@@ -1,5 +1,7 @@
 # Birth of the Electron
 
+### [▶ Open the simulator: law.pajuhaan.com](https://law.pajuhaan.com)
+
 **A live simulator of the Mother Law for the Electron.** It solves the paper's equation of motion in your browser. A rough cloud radiates its excess energy, closes into a single current ring and comes to rest with its clock still turning. The paper's observation rules then read the fine-structure constant, the magnetic anomaly and the mass from that cloud.
 
 ![The settled cloud, its current ring and the outgoing wave](docs/settled.jpg)
@@ -97,6 +99,7 @@ Cloudflare Pages is connected to this repository, and every push to `main` is de
 - Build command: `node build.js`
 - Build output directory: `public`
 - Production branch: `main`
+- Custom domain: `law.pajuhaan.com`
 
 ## Citing
 
