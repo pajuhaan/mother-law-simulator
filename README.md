@@ -6,7 +6,9 @@
 
 ## The paper
 
-> Mehrdad Pajuhaan, ***The Mother Law for the Electron: Mathematical Inevitability of the Single-Loop Ground State in C-Space*** (2026). Zenodo. [doi.org/10.5281/zenodo.25207794](https://doi.org/10.5281/zenodo.25207794)
+> Mehrdad Pajuhaan, ***The Mother Law for the Electron: Mathematical Inevitability of the Single-Loop Ground State in C-Space*** (2026). Zenodo. [doi.org/10.5281/zenodo.25207793](https://doi.org/10.5281/zenodo.25207793)
+
+This DOI always opens the latest version of the paper.
 
 The equations, the observation rules, the proofs and the assumptions are in the paper. This repository holds only the simulator. The paper is a preprint, and the identification of this state with the electron is its proposal.
 
@@ -106,7 +108,7 @@ Please cite the paper:
   title     = {The Mother Law for the Electron: Mathematical Inevitability of the Single-Loop Ground State in C-Space},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25207794},
-  url       = {https://doi.org/10.5281/zenodo.25207794}
+  doi       = {10.5281/zenodo.25207793},
+  url       = {https://doi.org/10.5281/zenodo.25207793}
 }
 ```
