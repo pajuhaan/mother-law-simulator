@@ -58,6 +58,18 @@ You can also kick a cloud, follow points inside it, move along the timeline or t
 
 The page is in English, Persian, German and Japanese, with light and dark themes. It needs a browser with WebGL2.
 
+## Hopf view
+
+The **Hopf** button next to the theme switch opens three linked pictures under the main views. You can also open it directly at [law.pajuhaan.com/#hopf](https://law.pajuhaan.com/#hopf).
+
+![Circles of the Hopf fibration for several θ, the sphere CP¹ and the Eguchi–Hanson fibre surface](docs/hopf.jpg)
+
+- **S³.** At each point of the cloud the two amplitudes, scaled to unit length, are a point of S³. All points with the same spin direction form a circle, and all circles with the same θ form a torus. The picture is a stereographic projection, with one θ or several nested tori. A bead runs along the chosen circle with the cloud's clock.
+- **CP¹.** The sphere of spin directions. Drag the point or use the slider to change θ. The small points are the directions in the running cloud, and "Follow the cloud" sets θ to its mean direction.
+- **Eguchi–Hanson.** The fibre circle at each radius y, embedded without distortion. It shrinks to a point at the bolt, y = 1. The orange ring is the equal-action cut y = 2^(1/4).
+
+In the paper's proposal the electron is one occupied cycle of the A₁ geometry, whose metric is Eguchi–Hanson. This view only displays the state. It does not enter the calculation.
+
 ## Run it locally
 
 Open `public/index.html` in a browser. It is one self-contained file. Only the web fonts are loaded from the network, and system fonts take over without them.
@@ -87,6 +99,7 @@ node tools/verify-models.js dots         # points inside the cloud
 | `src/models.js` | Ring model, moving cloud, second cloud, points inside the cloud |
 | `src/worker.js` | Two background threads: one integrates, one reads |
 | `src/constants.json`, `src/joint.json` | Fixed constants of the observation rules, computed from the paper's formulas |
+| `src/hopf.js` | The Hopf view |
 | `src/page.html`, `src/strings.js` | Interface, WebGL views and the texts in four languages |
 | `build.js` | Joins `src/` into `public/index.html` |
 | `public/` | What the website serves |
